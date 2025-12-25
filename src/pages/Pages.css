@@ -1,0 +1,181 @@
+.page-section {
+  padding: 3rem 2rem;
+  min-height: calc(100vh - 300px);
+}
+
+.content-box {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  color: #222222;
+  margin: 0 0 2rem 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.section-title {
+  font-size: 1.75rem;
+  color: #e65100;
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #222222;
+  margin: 0 0 1.5rem 0;
+}
+
+.section-block {
+  margin-bottom: 3rem;
+}
+
+.section-list {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #222222;
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+.section-list li {
+  margin-bottom: 0.75rem;
+}
+
+.highlight-box {
+  background-color: #fff3e0;
+  border-left: 4px solid #e65100;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.highlight-box h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #e65100;
+  font-weight: 600;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.activity-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 2rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.activity-card:hover {
+  box-shadow: 0 4px 12px rgba(230, 81, 0, 0.15);
+}
+
+.activity-title {
+  font-size: 1.25rem;
+  color: #e65100;
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+}
+
+.activity-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #222222;
+  margin: 0;
+}
+
+.team-section {
+  margin-top: 2rem;
+}
+
+.leader-card {
+  background-color: #ffffff;
+  border: 2px solid #e65100;
+  border-radius: 8px;
+  padding: 2.5rem;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.leader-name {
+  font-size: 2rem;
+  color: #e65100;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+
+.leader-role {
+  font-size: 1.25rem;
+  color: #ff9800;
+  margin: 0 0 1.5rem 0;
+  font-weight: 500;
+}
+
+.contact-info {
+  margin: 2rem 0;
+}
+
+.contact-item {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background-color: #f4f6f8;
+  border-radius: 8px;
+}
+
+.contact-label {
+  font-size: 1rem;
+  color: #e65100;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-value {
+  font-size: 1.25rem;
+  color: #222222;
+  margin: 0;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .page-section {
+    padding: 2rem 1.5rem;
+  }
+
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .section-text {
+    font-size: 1rem;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .leader-card {
+    padding: 2rem;
+  }
+
+  .leader-name {
+    font-size: 1.75rem;
+  }
+}
